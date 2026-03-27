@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "244823921381",
+    "project_id": "sahadayiz-3bdfb",
+    "storage_bucket": "sahadayiz-3bdfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244823921381:android:162dba76fa87635c9e3a0c",
+        "android_client_info": {
+          "package_name": "com.example.sahadayiz2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWBsevmwXuLOvV3TvHCmxjSrudDRSI1Pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
